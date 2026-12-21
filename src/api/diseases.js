@@ -13,7 +13,7 @@ export const DISEASE_REGISTRY = {
     description: "Disorders caused by CACNA1A gene variants including FHM1, EA2, and SCA6.",
     org: "CACNA1A Foundation", orgUrl: "https://cacna1a.org", area: "Neurology",
     featured: "NCT07221292",
-    featuredLabel: "Phase III levacetylleucine (IntraBio) — enrolling September 2026",
+    featuredLabel: "Phase III levacetylleucine (IntraBio) — active, enrollment closed",
     trialNote: null,
   },
 

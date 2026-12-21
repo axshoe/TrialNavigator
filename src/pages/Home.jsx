@@ -71,7 +71,7 @@ export default function Home({ go }) {
         <div className="section-label">Featured trial</div>
         <div className="featured-banner">
           <div style={{ fontSize: "0.75rem", letterSpacing: "0.07em", textTransform: "uppercase", opacity: 0.8, marginBottom: "0.5rem" }}>
-            Phase III · Opening September 2026 · NCT07221292
+            Phase III · Active, enrollment closed · NCT07221292
           </div>
           <h2>N-Acetyl-L-Leucine for CACNA1A Disorders (FHM1, EA2)</h2>
           <p>
@@ -82,7 +82,7 @@ export default function Home({ go }) {
           </p>
           <div className="featured-facts">
             <div><div className="featured-fact-label">Who may qualify</div><div className="featured-fact-val">Age 4+, confirmed CACNA1A diagnosis</div></div>
-            <div><div className="featured-fact-label">Enrollment opens</div><div className="featured-fact-val">September 1, 2026</div></div>
+            <div><div className="featured-fact-label">Enrollment status</div><div className="featured-fact-val">Closed to new participants</div></div>
             <div><div className="featured-fact-label">Trial contact</div><div className="featured-fact-val"><a href="mailto:ccfields@intrabio.com">ccfields@intrabio.com</a></div></div>
           </div>
           <button
@@ -117,7 +117,7 @@ export default function Home({ go }) {
             The tool updates automatically every week with no maintenance required.
           </p>
           <div className="code-block">
-            {`<iframe src="https://trialnavigator.vercel.app?embed=1&disease=cacna1a" width="100%" height="700" frameborder="0"></iframe>`}
+            {`<iframe src="https://trial-navigator.vercel.app?embed=1&disease=cacna1a" width="100%" height="700" frameborder="0"></iframe>`}
           </div>
           <p style={{ fontFamily: "var(--body)", fontSize: "0.8125rem", color: "var(--ink-3)", marginTop: "0.75rem" }}>
             Replace <code style={{ fontFamily: "var(--mono)", fontSize: "0.8rem" }}>cacna1a</code> with any disease ID.

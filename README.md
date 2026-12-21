@@ -19,7 +19,7 @@ Replace `cacna1a` with any disease ID from the registry below:
 
 ```html
 <iframe
-  src="https://trialnavigator.vercel.app?embed=1&disease=cacna1a"
+  src="https://trial-navigator.vercel.app?embed=1&disease=cacna1a"
   width="100%"
   height="700"
   frameborder="0"
