@@ -1,13 +1,21 @@
 {
-  "generated": "2026-12-21T17:45:30.867337",
+  "generated": "2026-12-28T18:50:05.383238",
   "changes": [
+    {
+      "nct_id": "NCT01543750",
+      "disease": "cacna1a",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:46.232057"
+    },
     {
       "nct_id": "NCT07221292",
       "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
       "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:12.375249"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
       "nct_id": "NCT06585605",
@@ -15,7 +23,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:12.375249"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
       "nct_id": "NCT06967727",
@@ -23,15 +31,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:12.375249"
-    },
-    {
-      "nct_id": "NCT01543750",
-      "disease": "cacna1a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:12.375249"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
       "nct_id": "NCT00687947",
@@ -39,15 +39,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
-    },
-    {
-      "nct_id": "NCT00541736",
-      "disease": "cacna1a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
       "nct_id": "NCT00358839",
@@ -55,7 +47,15 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
+      "at": "2026-12-28T18:49:46.232057"
+    },
+    {
+      "nct_id": "NCT00541736",
+      "disease": "cacna1a",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
       "nct_id": "NCT00257985",
@@ -63,23 +63,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
-    },
-    {
-      "nct_id": "NCT01470729",
-      "disease": "cacna1a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
-    },
-    {
-      "nct_id": "NCT00110045",
-      "disease": "cacna1a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
       "nct_id": "NCT05687474",
@@ -87,7 +71,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
       "nct_id": "NCT01793168",
@@ -95,47 +79,23 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:12.375249"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT07325487",
+      "nct_id": "NCT00110045",
       "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:12.375249"
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT05826171",
+      "nct_id": "NCT01470729",
       "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:12.375249"
-    },
-    {
-      "nct_id": "NCT01060371",
-      "disease": "cacna1a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:12.375249"
-    },
-    {
-      "nct_id": "NCT07288437",
-      "disease": "cacna1a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:12.375249"
-    },
-    {
-      "nct_id": "NCT03378414",
-      "disease": "cacna1a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:12.375249"
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
       "nct_id": "NCT01934998",
@@ -143,15 +103,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
-    },
-    {
-      "nct_id": "NCT04268147",
-      "disease": "cacna1a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
       "nct_id": "NCT01811706",
@@ -159,39 +111,23 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT02960893",
+      "nct_id": "NCT01060371",
       "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT01037777",
+      "nct_id": "NCT05826171",
       "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
-    },
-    {
-      "nct_id": "NCT03701399",
-      "disease": "cacna1a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:12.375249"
-    },
-    {
-      "nct_id": "NCT03408080",
-      "disease": "cacna1a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:12.375249"
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
       "nct_id": "NCT04301284",
@@ -199,255 +135,71 @@
       "change_type": "new_trial",
       "old": null,
       "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:12.375249"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT07181837",
-      "disease": "angelman",
+      "nct_id": "NCT07325487",
+      "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT05945576",
-      "disease": "angelman",
+      "nct_id": "NCT03378414",
+      "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
+      "new": "NOT_YET_RECRUITING",
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT01281475",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT04863794",
-      "disease": "angelman",
+      "nct_id": "NCT02960893",
+      "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT00773825",
-      "disease": "angelman",
+      "nct_id": "NCT01037777",
+      "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT04768803",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT06415344",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT00348933",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT03358823",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT06353620",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT04106557",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT07782827",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT02381457",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT05127226",
-      "disease": "angelman",
+      "nct_id": "NCT03408080",
+      "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
       "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT01852708",
-      "disease": "angelman",
+      "nct_id": "NCT03701399",
+      "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT03836300",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ENROLLING_BY_INVITATION",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT00829439",
-      "disease": "angelman",
+      "nct_id": "NCT04268147",
+      "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
-      "nct_id": "NCT04507997",
-      "disease": "angelman",
+      "nct_id": "NCT07288437",
+      "disease": "cacna1a",
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT07417137",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT01903681",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT06115109",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT05100810",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT06337383",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT04155944",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT02670694",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT04103333",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT04259281",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT03109756",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT03235037",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT03720028",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT04428281",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:46.232057"
     },
     {
       "nct_id": "NCT02056665",
@@ -455,15 +207,47 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
-      "nct_id": "NCT05293184",
+      "nct_id": "NCT02381457",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT04863794",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT07181837",
       "disease": "angelman",
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT04106557",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT03720028",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
       "nct_id": "NCT06229769",
@@ -471,127 +255,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT06914609",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT05011851",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT07605429",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT00296764",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT05637697",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT07136454",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "AVAILABLE",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT02996305",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT02226458",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT03655223",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT02109770",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT06737718",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT07157254",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT01906866",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT03644693",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
-    },
-    {
-      "nct_id": "NCT03882918",
-      "disease": "angelman",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
       "nct_id": "NCT05630066",
@@ -599,7 +263,39 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT02996305",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT07605429",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT02670694",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT05011851",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
       "nct_id": "NCT06617429",
@@ -607,31 +303,119 @@
       "change_type": "new_trial",
       "old": null,
       "new": "TERMINATED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
-      "nct_id": "NCT03650569",
+      "nct_id": "NCT06415344",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT01281475",
       "disease": "angelman",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
-      "nct_id": "NCT01531582",
+      "nct_id": "NCT06737718",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT03882918",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT06353620",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT04155944",
       "disease": "angelman",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
-      "nct_id": "NCT05783791",
+      "nct_id": "NCT04428281",
       "disease": "angelman",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT05127226",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT03109756",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT06337383",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT02109770",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT03358823",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT01852708",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT05945576",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
       "nct_id": "NCT00004351",
@@ -639,7 +423,143 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT00829439",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT01903681",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT04507997",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT03655223",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT08004256",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT04768803",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT05100810",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT00348933",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT01531582",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT03836300",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ENROLLING_BY_INVITATION",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT05783791",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT03644693",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT01906866",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT04259281",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT05293184",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT02226458",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT07157254",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
       "nct_id": "NCT06139172",
@@ -647,31 +567,95 @@
       "change_type": "new_trial",
       "old": null,
       "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:13.370353"
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
-      "nct_id": "NCT07463599",
-      "disease": "ctnnb1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.828618"
-    },
-    {
-      "nct_id": "NCT04812119",
-      "disease": "ctnnb1",
+      "nct_id": "NCT03235037",
+      "disease": "angelman",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:13.828618"
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
-      "nct_id": "NCT07167732",
-      "disease": "ctnnb1",
+      "nct_id": "NCT07136454",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "AVAILABLE",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT06914609",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT03650569",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT05637697",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT07417137",
+      "disease": "angelman",
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.828618"
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT00773825",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT07782827",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT04103333",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT06115109",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:47.629301"
+    },
+    {
+      "nct_id": "NCT00296764",
+      "disease": "angelman",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:47.629301"
     },
     {
       "nct_id": "NCT05919264",
@@ -679,15 +663,23 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.828618"
+      "at": "2026-12-28T18:49:48.177839"
     },
     {
-      "nct_id": "NCT01238250",
+      "nct_id": "NCT07463599",
       "disease": "ctnnb1",
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.828618"
+      "at": "2026-12-28T18:49:48.177839"
+    },
+    {
+      "nct_id": "NCT07167732",
+      "disease": "ctnnb1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:48.177839"
     },
     {
       "nct_id": "NCT07270549",
@@ -695,7 +687,23 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:13.828618"
+      "at": "2026-12-28T18:49:48.177839"
+    },
+    {
+      "nct_id": "NCT04812119",
+      "disease": "ctnnb1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:48.177839"
+    },
+    {
+      "nct_id": "NCT01238250",
+      "disease": "ctnnb1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:48.177839"
     },
     {
       "nct_id": "NCT02705677",
@@ -703,15 +711,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:14.743378"
-    },
-    {
-      "nct_id": "NCT06938542",
-      "disease": "foxg1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ENROLLING_BY_INVITATION",
-      "at": "2026-12-21T17:45:14.743378"
+      "at": "2026-12-28T18:49:49.242164"
     },
     {
       "nct_id": "NCT00299312",
@@ -719,7 +719,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:14.743378"
+      "at": "2026-12-28T18:49:49.242164"
     },
     {
       "nct_id": "NCT02738281",
@@ -727,7 +727,15 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:14.743378"
+      "at": "2026-12-28T18:49:49.242164"
+    },
+    {
+      "nct_id": "NCT06938542",
+      "disease": "foxg1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ENROLLING_BY_INVITATION",
+      "at": "2026-12-28T18:49:49.242164"
     },
     {
       "nct_id": "NCT07293546",
@@ -735,39 +743,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "ENROLLING_BY_INVITATION",
-      "at": "2026-12-21T17:45:14.743378"
-    },
-    {
-      "nct_id": "NCT06555965",
-      "disease": "stxbp1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:17.910274"
-    },
-    {
-      "nct_id": "NCT05462054",
-      "disease": "stxbp1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:17.910274"
-    },
-    {
-      "nct_id": "NCT06625112",
-      "disease": "stxbp1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:17.910274"
-    },
-    {
-      "nct_id": "NCT05161494",
-      "disease": "stxbp1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:17.910274"
+      "at": "2026-12-28T18:49:49.242164"
     },
     {
       "nct_id": "NCT05232630",
@@ -775,7 +751,15 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:17.910274"
+      "at": "2026-12-28T18:49:49.809138"
+    },
+    {
+      "nct_id": "NCT05462054",
+      "disease": "stxbp1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:49.809138"
     },
     {
       "nct_id": "NCT06356233",
@@ -783,7 +767,31 @@
       "change_type": "new_trial",
       "old": null,
       "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:17.910274"
+      "at": "2026-12-28T18:49:49.809138"
+    },
+    {
+      "nct_id": "NCT06555965",
+      "disease": "stxbp1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:49.809138"
+    },
+    {
+      "nct_id": "NCT05161494",
+      "disease": "stxbp1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:49.809138"
+    },
+    {
+      "nct_id": "NCT06625112",
+      "disease": "stxbp1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:49.809138"
     },
     {
       "nct_id": "NCT04937062",
@@ -791,7 +799,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:17.910274"
+      "at": "2026-12-28T18:49:49.809138"
     },
     {
       "nct_id": "NCT06983158",
@@ -799,31 +807,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "TERMINATED",
-      "at": "2026-12-21T17:45:17.910274"
-    },
-    {
-      "nct_id": "NCT03934268",
-      "disease": "kcnq2",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:18.362351"
-    },
-    {
-      "nct_id": "NCT04802135",
-      "disease": "kcnq2",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:18.362351"
-    },
-    {
-      "nct_id": "NCT05157737",
-      "disease": "kcnq2",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:18.362351"
+      "at": "2026-12-28T18:49:49.809138"
     },
     {
       "nct_id": "NCT04639310",
@@ -831,7 +815,31 @@
       "change_type": "new_trial",
       "old": null,
       "new": "TERMINATED",
-      "at": "2026-12-21T17:45:18.362351"
+      "at": "2026-12-28T18:49:50.330604"
+    },
+    {
+      "nct_id": "NCT05157737",
+      "disease": "kcnq2",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:50.330604"
+    },
+    {
+      "nct_id": "NCT03934268",
+      "disease": "kcnq2",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:50.330604"
+    },
+    {
+      "nct_id": "NCT04802135",
+      "disease": "kcnq2",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:50.330604"
     },
     {
       "nct_id": "NCT04912856",
@@ -839,47 +847,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "TERMINATED",
-      "at": "2026-12-21T17:45:18.362351"
-    },
-    {
-      "nct_id": "NCT03572933",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:18.833785"
-    },
-    {
-      "nct_id": "NCT03861871",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:18.833785"
-    },
-    {
-      "nct_id": "NCT06663163",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:18.833785"
-    },
-    {
-      "nct_id": "NCT04678479",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NO_LONGER_AVAILABLE",
-      "at": "2026-12-21T17:45:18.833785"
-    },
-    {
-      "nct_id": "NCT05249556",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:18.833785"
+      "at": "2026-12-28T18:49:50.330604"
     },
     {
       "nct_id": "NCT03635073",
@@ -887,63 +855,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "TERMINATED",
-      "at": "2026-12-21T17:45:18.833785"
-    },
-    {
-      "nct_id": "NCT06149663",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "AVAILABLE",
-      "at": "2026-12-21T17:45:18.833785"
-    },
-    {
-      "nct_id": "NCT03694275",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:18.833785"
-    },
-    {
-      "nct_id": "NCT03650452",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:18.833785"
-    },
-    {
-      "nct_id": "NCT05364021",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:18.833785"
-    },
-    {
-      "nct_id": "NCT06447675",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:18.833785"
-    },
-    {
-      "nct_id": "NCT04486768",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "SUSPENDED",
-      "at": "2026-12-21T17:45:18.833785"
-    },
-    {
-      "nct_id": "NCT05558371",
-      "disease": "cdkl5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:18.833785"
+      "at": "2026-12-28T18:49:50.879126"
     },
     {
       "nct_id": "NCT06448663",
@@ -951,31 +863,63 @@
       "change_type": "new_trial",
       "old": null,
       "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:18.833785"
+      "at": "2026-12-28T18:49:50.879126"
     },
     {
-      "nct_id": "NCT05373719",
+      "nct_id": "NCT05558371",
       "disease": "cdkl5",
       "change_type": "new_trial",
       "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:18.833785"
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:50.879126"
     },
     {
-      "nct_id": "NCT05626634",
+      "nct_id": "NCT06447675",
       "disease": "cdkl5",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:18.833785"
+      "at": "2026-12-28T18:49:50.879126"
     },
     {
-      "nct_id": "NCT07602205",
+      "nct_id": "NCT03861871",
+      "disease": "cdkl5",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:50.879126"
+    },
+    {
+      "nct_id": "NCT05249556",
       "disease": "cdkl5",
       "change_type": "new_trial",
       "old": null,
       "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:18.833785"
+      "at": "2026-12-28T18:49:50.879126"
+    },
+    {
+      "nct_id": "NCT03694275",
+      "disease": "cdkl5",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:50.879126"
+    },
+    {
+      "nct_id": "NCT04678479",
+      "disease": "cdkl5",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NO_LONGER_AVAILABLE",
+      "at": "2026-12-28T18:49:50.879126"
+    },
+    {
+      "nct_id": "NCT03650452",
+      "disease": "cdkl5",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:50.879126"
     },
     {
       "nct_id": "NCT05064878",
@@ -983,151 +927,71 @@
       "change_type": "new_trial",
       "old": null,
       "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:18.833785"
+      "at": "2026-12-28T18:49:50.879126"
     },
     {
-      "nct_id": "NCT07592650",
-      "disease": "dravet",
+      "nct_id": "NCT06149663",
+      "disease": "cdkl5",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "AVAILABLE",
+      "at": "2026-12-28T18:49:50.879126"
+    },
+    {
+      "nct_id": "NCT06663163",
+      "disease": "cdkl5",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:50.879126"
     },
     {
-      "nct_id": "NCT04485104",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06422377",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02682927",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT04611438",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT04940624",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT04437004",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "APPROVED_FOR_MARKETING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT01983722",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "APPROVED_FOR_MARKETING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT07225231",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ENROLLING_BY_INVITATION",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT07989137",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT07176832",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02896608",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT07013331",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT05472389",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06924827",
-      "disease": "dravet",
+      "nct_id": "NCT07602205",
+      "disease": "cdkl5",
       "change_type": "new_trial",
       "old": null,
       "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:50.879126"
     },
     {
-      "nct_id": "NCT05485831",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02415686",
-      "disease": "dravet",
+      "nct_id": "NCT03572933",
+      "disease": "cdkl5",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:50.879126"
     },
     {
-      "nct_id": "NCT02174094",
-      "disease": "dravet",
+      "nct_id": "NCT05626634",
+      "disease": "cdkl5",
       "change_type": "new_trial",
       "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:20.726454"
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:50.879126"
+    },
+    {
+      "nct_id": "NCT05364021",
+      "disease": "cdkl5",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:50.879126"
+    },
+    {
+      "nct_id": "NCT04486768",
+      "disease": "cdkl5",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "SUSPENDED",
+      "at": "2026-12-28T18:49:50.879126"
+    },
+    {
+      "nct_id": "NCT05373719",
+      "disease": "cdkl5",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:50.879126"
     },
     {
       "nct_id": "NCT03467113",
@@ -1135,375 +999,15 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:53.331645"
     },
     {
-      "nct_id": "NCT03254680",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02091375",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT04537832",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT03857451",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06738732",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06283212",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT04442295",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT05982717",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT01835314",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NO_LONGER_AVAILABLE",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT05126914",
+      "nct_id": "NCT07989137",
       "disease": "dravet",
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02926898",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02815540",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06401538",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT07675746",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02187809",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT05635266",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06598449",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT04614506",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT03780127",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "APPROVED_FOR_MARKETING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02091206",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02358538",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT04462770",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02224703",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT05560282",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02286986",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT07531745",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT04740476",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06908226",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ENROLLING_BY_INVITATION",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02318602",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT03936777",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02910297",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT07112365",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06118255",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02239276",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NO_LONGER_AVAILABLE",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT07251673",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06660394",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06371794",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06872125",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT05140122",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06504511",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02229032",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT04069689",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02318563",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT06112275",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT05026398",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT02823145",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:53.331645"
     },
     {
       "nct_id": "NCT01607073",
@@ -1511,55 +1015,111 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:53.331645"
     },
     {
-      "nct_id": "NCT05044819",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT04457687",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NO_LONGER_AVAILABLE",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT05544058",
+      "nct_id": "NCT03936777",
       "disease": "dravet",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:53.331645"
     },
     {
-      "nct_id": "NCT05651204",
+      "nct_id": "NCT07251673",
       "disease": "dravet",
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:53.331645"
     },
     {
-      "nct_id": "NCT07982611",
+      "nct_id": "NCT06283212",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02174094",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02318602",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06872125",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT07013331",
       "disease": "dravet",
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:53.331645"
     },
     {
-      "nct_id": "NCT05419492",
+      "nct_id": "NCT02926898",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT04069689",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT05026398",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02318563",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02224703",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06401538",
       "disease": "dravet",
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:53.331645"
     },
     {
       "nct_id": "NCT04572243",
@@ -1567,31 +1127,31 @@
       "change_type": "new_trial",
       "old": null,
       "new": "TERMINATED",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:53.331645"
     },
     {
-      "nct_id": "NCT03024827",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT07968779",
-      "disease": "dravet",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:20.726454"
-    },
-    {
-      "nct_id": "NCT05163314",
+      "nct_id": "NCT02187809",
       "disease": "dravet",
       "change_type": "new_trial",
       "old": null,
       "new": "TERMINATED",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT04740476",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT05560282",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:53.331645"
     },
     {
       "nct_id": "NCT03299842",
@@ -1599,7 +1159,447 @@
       "change_type": "new_trial",
       "old": null,
       "new": "TERMINATED",
-      "at": "2026-12-21T17:45:20.726454"
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02239276",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NO_LONGER_AVAILABLE",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT01835314",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NO_LONGER_AVAILABLE",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT04462770",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06112275",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT04611438",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT07112365",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT07176832",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06924827",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NOT_YET_RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06118255",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT04442295",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02091375",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02815540",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT05544058",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06422377",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT07531745",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02896608",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06371794",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT03024827",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT03857451",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT07675746",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06738732",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NOT_YET_RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT04614506",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT04940624",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT04485104",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT05982717",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT05635266",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT03780127",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "APPROVED_FOR_MARKETING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT05044819",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT07592650",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06395792",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT04537832",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06504511",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT04437004",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "APPROVED_FOR_MARKETING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02758626",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02910297",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT07801404",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NOT_YET_RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02682927",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT05140122",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02091206",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT08007350",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NOT_YET_RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02229032",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT05472389",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT04457687",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NO_LONGER_AVAILABLE",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06598449",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT05419492",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT06660394",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02823145",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02224573",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT05163314",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT07968779",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02286986",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT01533506",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NO_LONGER_AVAILABLE",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT03254680",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT05651204",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:53.331645"
+    },
+    {
+      "nct_id": "NCT02415686",
+      "disease": "dravet",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:53.331645"
     },
     {
       "nct_id": "NCT07476417",
@@ -1607,15 +1607,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:21.213209"
-    },
-    {
-      "nct_id": "NCT04832425",
-      "disease": "gaba_a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:22.577108"
+      "at": "2026-12-28T18:49:53.874849"
     },
     {
       "nct_id": "NCT03462641",
@@ -1623,15 +1615,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:22.577108"
-    },
-    {
-      "nct_id": "NCT00306865",
-      "disease": "gaba_a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:22.577108"
+      "at": "2026-12-28T18:49:55.430092"
     },
     {
       "nct_id": "NCT03115489",
@@ -1639,7 +1623,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:22.577108"
+      "at": "2026-12-28T18:49:55.430092"
     },
     {
       "nct_id": "NCT04969510",
@@ -1647,47 +1631,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:22.577108"
-    },
-    {
-      "nct_id": "NCT00034398",
-      "disease": "gaba_a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:22.577108"
-    },
-    {
-      "nct_id": "NCT05260541",
-      "disease": "gaba_a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:22.577108"
-    },
-    {
-      "nct_id": "NCT00093951",
-      "disease": "gaba_a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:22.577108"
-    },
-    {
-      "nct_id": "NCT01183312",
-      "disease": "gaba_a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:22.577108"
-    },
-    {
-      "nct_id": "NCT03440112",
-      "disease": "gaba_a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:22.577108"
+      "at": "2026-12-28T18:49:55.430092"
     },
     {
       "nct_id": "NCT01563224",
@@ -1695,23 +1639,47 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:22.577108"
+      "at": "2026-12-28T18:49:55.430092"
     },
     {
-      "nct_id": "NCT01819675",
-      "disease": "gaba_a",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:22.577108"
-    },
-    {
-      "nct_id": "NCT00129441",
+      "nct_id": "NCT04832425",
       "disease": "gaba_a",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:22.577108"
+      "at": "2026-12-28T18:49:55.430092"
+    },
+    {
+      "nct_id": "NCT01183312",
+      "disease": "gaba_a",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:55.430092"
+    },
+    {
+      "nct_id": "NCT00034398",
+      "disease": "gaba_a",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:55.430092"
+    },
+    {
+      "nct_id": "NCT05260541",
+      "disease": "gaba_a",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:55.430092"
+    },
+    {
+      "nct_id": "NCT00093951",
+      "disease": "gaba_a",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:55.430092"
     },
     {
       "nct_id": "NCT06704594",
@@ -1719,151 +1687,39 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:22.577108"
+      "at": "2026-12-28T18:49:55.430092"
     },
     {
-      "nct_id": "NCT02960217",
-      "disease": "glut1",
+      "nct_id": "NCT01819675",
+      "disease": "gaba_a",
       "change_type": "new_trial",
       "old": null,
       "new": "TERMINATED",
-      "at": "2026-12-21T17:45:23.047226"
+      "at": "2026-12-28T18:49:55.430092"
     },
     {
-      "nct_id": "NCT02018315",
-      "disease": "glut1",
+      "nct_id": "NCT03440112",
+      "disease": "gaba_a",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.047226"
+      "at": "2026-12-28T18:49:55.430092"
     },
     {
-      "nct_id": "NCT02018302",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NO_LONGER_AVAILABLE",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT03202108",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT04399954",
-      "disease": "glut1",
+      "nct_id": "NCT00129441",
+      "disease": "gaba_a",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.047226"
+      "at": "2026-12-28T18:49:55.430092"
     },
     {
-      "nct_id": "NCT05085704",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT02000960",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT03041363",
-      "disease": "glut1",
+      "nct_id": "NCT00306865",
+      "disease": "gaba_a",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT07432490",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT05887739",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT02599961",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT04112862",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT03181399",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT02013583",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT03722212",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT04137692",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT02021526",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT02036853",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.047226"
+      "at": "2026-12-28T18:49:55.430092"
     },
     {
       "nct_id": "NCT01993186",
@@ -1871,23 +1727,55 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.047226"
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
-      "nct_id": "NCT02014883",
+      "nct_id": "NCT02599961",
+      "disease": "glut1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:56.084186"
+    },
+    {
+      "nct_id": "NCT07432490",
+      "disease": "glut1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:56.084186"
+    },
+    {
+      "nct_id": "NCT05085704",
+      "disease": "glut1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:56.084186"
+    },
+    {
+      "nct_id": "NCT04137692",
+      "disease": "glut1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NOT_YET_RECRUITING",
+      "at": "2026-12-28T18:49:56.084186"
+    },
+    {
+      "nct_id": "NCT02960217",
+      "disease": "glut1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:56.084186"
+    },
+    {
+      "nct_id": "NCT03041363",
       "disease": "glut1",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.047226"
-    },
-    {
-      "nct_id": "NCT02968953",
-      "disease": "glut1",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NO_LONGER_AVAILABLE",
-      "at": "2026-12-21T17:45:23.047226"
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
       "nct_id": "NCT02915211",
@@ -1895,519 +1783,119 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.047226"
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
-      "nct_id": "NCT03492346",
-      "disease": "lgmd",
+      "nct_id": "NCT02000960",
+      "disease": "glut1",
       "change_type": "new_trial",
       "old": null,
       "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
-      "nct_id": "NCT04202627",
-      "disease": "lgmd",
+      "nct_id": "NCT05887739",
+      "disease": "glut1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.084186"
+    },
+    {
+      "nct_id": "NCT02014883",
+      "disease": "glut1",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
-      "nct_id": "NCT06952686",
-      "disease": "lgmd",
+      "nct_id": "NCT02018315",
+      "disease": "glut1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.084186"
+    },
+    {
+      "nct_id": "NCT04112862",
+      "disease": "glut1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.084186"
+    },
+    {
+      "nct_id": "NCT02018302",
+      "disease": "glut1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NO_LONGER_AVAILABLE",
+      "at": "2026-12-28T18:49:56.084186"
+    },
+    {
+      "nct_id": "NCT02968953",
+      "disease": "glut1",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NO_LONGER_AVAILABLE",
+      "at": "2026-12-28T18:49:56.084186"
+    },
+    {
+      "nct_id": "NCT02021526",
+      "disease": "glut1",
       "change_type": "new_trial",
       "old": null,
       "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
-      "nct_id": "NCT02810028",
-      "disease": "lgmd",
+      "nct_id": "NCT03722212",
+      "disease": "glut1",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
-      "nct_id": "NCT04349566",
-      "disease": "lgmd",
+      "nct_id": "NCT02013583",
+      "disease": "glut1",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
-      "nct_id": "NCT04001595",
-      "disease": "lgmd",
+      "nct_id": "NCT02036853",
+      "disease": "glut1",
       "change_type": "new_trial",
       "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
-      "nct_id": "NCT05224505",
-      "disease": "lgmd",
+      "nct_id": "NCT03181399",
+      "disease": "glut1",
       "change_type": "new_trial",
       "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
-      "nct_id": "NCT07874516",
-      "disease": "lgmd",
+      "nct_id": "NCT04399954",
+      "disease": "glut1",
       "change_type": "new_trial",
       "old": null,
-      "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
-      "nct_id": "NCT02245711",
-      "disease": "lgmd",
+      "nct_id": "NCT03202108",
+      "disease": "glut1",
       "change_type": "new_trial",
       "old": null,
       "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT02050776",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT03652259",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT00873782",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05528757",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT03981289",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT01740908",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT07711730",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT01976091",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT01783509",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT03842878",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05230459",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT03783923",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT00893334",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT01035983",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT01066455",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05244824",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT06210672",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT04054375",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT00313677",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT00527228",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05956132",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT03488784",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05588401",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT06507215",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT06605612",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ENROLLING_BY_INVITATION",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05102799",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT02841267",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT01126697",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05286281",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT02836418",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05952388",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "WITHDRAWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT02428985",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT01081080",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05618080",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05902351",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT04475926",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT04989751",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT01403402",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT04772027",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT06378203",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT06747273",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05973630",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05876780",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT01676077",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05775848",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT02165358",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT00104078",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT07859592",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT00785005",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT02635321",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05206617",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT07072676",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ENROLLING_BY_INVITATION",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT04824040",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ENROLLING_BY_INVITATION",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT06390566",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT00786019",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.084186"
     },
     {
       "nct_id": "NCT02710500",
@@ -2415,111 +1903,39 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
-      "nct_id": "NCT05409079",
+      "nct_id": "NCT05956132",
       "disease": "lgmd",
       "change_type": "new_trial",
       "old": null,
       "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
-      "nct_id": "NCT05989620",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT05906251",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT06246513",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT02759302",
+      "nct_id": "NCT02810028",
       "disease": "lgmd",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
-      "nct_id": "NCT03930628",
+      "nct_id": "NCT04772027",
       "disease": "lgmd",
       "change_type": "new_trial",
       "old": null,
       "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
-      "nct_id": "NCT03127241",
+      "nct_id": "NCT06605612",
       "disease": "lgmd",
       "change_type": "new_trial",
       "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT02285062",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT07678775",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT00494195",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT01344798",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT07184047",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
-    },
-    {
-      "nct_id": "NCT06399770",
-      "disease": "lgmd",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:23.602949"
+      "new": "ENROLLING_BY_INVITATION",
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
       "nct_id": "NCT00457912",
@@ -2527,7 +1943,191 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05618080",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT03930628",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT00527228",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT03652259",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT00873782",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05206617",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT00893334",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT04989751",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05528757",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT06210672",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT06246513",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT01126697",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT06507215",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT04001595",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT00313677",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT02836418",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT02428985",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT02050776",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT00494195",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05906251",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT07859592",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NOT_YET_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05230459",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT03492346",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
       "nct_id": "NCT00390104",
@@ -2535,15 +2135,119 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
-      "nct_id": "NCT02579239",
+      "nct_id": "NCT02635321",
       "disease": "lgmd",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT07184047",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05409079",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05775848",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT02285062",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT04824040",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ENROLLING_BY_INVITATION",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05244824",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT06390566",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT03842878",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT01403402",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT04475926",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT00104078",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT07874516",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NOT_YET_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT04349566",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
       "nct_id": "NCT04800874",
@@ -2551,15 +2255,103 @@
       "change_type": "new_trial",
       "old": null,
       "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
-      "nct_id": "NCT03439514",
+      "nct_id": "NCT07072676",
       "disease": "lgmd",
       "change_type": "new_trial",
       "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:23.602949"
+      "new": "ENROLLING_BY_INVITATION",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT02841267",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT02165358",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT03127241",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT07678775",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05973630",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT01740908",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT03488784",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT00786019",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT01976091",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05876780",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT01344798",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
       "nct_id": "NCT04509609",
@@ -2567,15 +2359,215 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:23.602949"
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
-      "nct_id": "NCT04395495",
-      "disease": "syngap1",
+      "nct_id": "NCT02759302",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT04202627",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT06399770",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05224505",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT01066455",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT02579239",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05102799",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05952388",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT03981289",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05902351",
+      "disease": "lgmd",
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:24.078011"
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT01035983",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT06952686",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT04054375",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT02245711",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "WITHDRAWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT03783923",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT07711730",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05588401",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT01783509",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05286281",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT06378203",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT00785005",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT03439514",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT01081080",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT05989620",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT06747273",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:56.848070"
+    },
+    {
+      "nct_id": "NCT01676077",
+      "disease": "lgmd",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:49:56.848070"
     },
     {
       "nct_id": "NCT07935135",
@@ -2583,15 +2575,15 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:24.078011"
+      "at": "2026-12-28T18:49:57.471795"
     },
     {
-      "nct_id": "NCT05307679",
-      "disease": "dup15q",
+      "nct_id": "NCT04395495",
+      "disease": "syngap1",
       "change_type": "new_trial",
       "old": null,
-      "new": "TERMINATED",
-      "at": "2026-12-21T17:45:24.531621"
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:57.471795"
     },
     {
       "nct_id": "NCT05281965",
@@ -2599,15 +2591,23 @@
       "change_type": "new_trial",
       "old": null,
       "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:24.531621"
+      "at": "2026-12-28T18:49:57.987135"
+    },
+    {
+      "nct_id": "NCT05307679",
+      "disease": "dup15q",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "TERMINATED",
+      "at": "2026-12-28T18:49:57.987135"
     },
     {
       "nct_id": "NCT07846215",
       "disease": "dup15q",
       "change_type": "new_trial",
       "old": null,
-      "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:24.531621"
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:49:57.987135"
     },
     {
       "nct_id": "NCT07079696",
@@ -2615,23 +2615,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:24.531621"
-    },
-    {
-      "nct_id": "NCT05818943",
-      "disease": "grin",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:25.451093"
-    },
-    {
-      "nct_id": "NCT01496989",
-      "disease": "grin",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:25.451093"
+      "at": "2026-12-28T18:49:57.987135"
     },
     {
       "nct_id": "NCT01264445",
@@ -2639,15 +2623,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:25.451093"
-    },
-    {
-      "nct_id": "NCT01705990",
-      "disease": "grin",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:25.451093"
+      "at": "2026-12-28T18:49:59.034967"
     },
     {
       "nct_id": "NCT07224581",
@@ -2655,23 +2631,15 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:25.451093"
+      "at": "2026-12-28T18:49:59.034967"
     },
     {
-      "nct_id": "NCT07941206",
-      "disease": "grin",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:25.451093"
-    },
-    {
-      "nct_id": "NCT00851383",
+      "nct_id": "NCT01705990",
       "disease": "grin",
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:25.451093"
+      "at": "2026-12-28T18:49:59.034967"
     },
     {
       "nct_id": "NCT04646447",
@@ -2679,7 +2647,15 @@
       "change_type": "new_trial",
       "old": null,
       "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:25.451093"
+      "at": "2026-12-28T18:49:59.034967"
+    },
+    {
+      "nct_id": "NCT01496989",
+      "disease": "grin",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:59.034967"
     },
     {
       "nct_id": "NCT07377032",
@@ -2687,7 +2663,31 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:25.451093"
+      "at": "2026-12-28T18:49:59.034967"
+    },
+    {
+      "nct_id": "NCT05818943",
+      "disease": "grin",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "ACTIVE_NOT_RECRUITING",
+      "at": "2026-12-28T18:49:59.034967"
+    },
+    {
+      "nct_id": "NCT00851383",
+      "disease": "grin",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:59.034967"
+    },
+    {
+      "nct_id": "NCT07941206",
+      "disease": "grin",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "NOT_YET_RECRUITING",
+      "at": "2026-12-28T18:49:59.034967"
     },
     {
       "nct_id": "NCT02099994",
@@ -2695,7 +2695,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:25.451093"
+      "at": "2026-12-28T18:49:59.034967"
     },
     {
       "nct_id": "NCT07931690",
@@ -2703,7 +2703,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "NOT_YET_RECRUITING",
-      "at": "2026-12-21T17:45:25.451093"
+      "at": "2026-12-28T18:49:59.034967"
     },
     {
       "nct_id": "NCT00163085",
@@ -2711,15 +2711,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:25.451093"
-    },
-    {
-      "nct_id": "NCT00472576",
-      "disease": "grin",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:25.451093"
+      "at": "2026-12-28T18:49:59.034967"
     },
     {
       "nct_id": "NCT00526968",
@@ -2727,7 +2719,15 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:25.451093"
+      "at": "2026-12-28T18:49:59.034967"
+    },
+    {
+      "nct_id": "NCT00472576",
+      "disease": "grin",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:49:59.034967"
     },
     {
       "nct_id": "NCT05666687",
@@ -2735,7 +2735,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:25.451093"
+      "at": "2026-12-28T18:49:59.034967"
     },
     {
       "nct_id": "NCT07413211",
@@ -2743,15 +2743,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:25.897418"
-    },
-    {
-      "nct_id": "NCT05440994",
-      "disease": "inad",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:27.251463"
+      "at": "2026-12-28T18:49:59.541744"
     },
     {
       "nct_id": "NCT05522374",
@@ -2759,7 +2751,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:27.251463"
+      "at": "2026-12-28T18:50:01.092524"
     },
     {
       "nct_id": "NCT03570931",
@@ -2767,15 +2759,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:27.251463"
-    },
-    {
-      "nct_id": "NCT02587858",
-      "disease": "inad",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:27.251463"
+      "at": "2026-12-28T18:50:01.092524"
     },
     {
       "nct_id": "NCT03726996",
@@ -2783,7 +2767,15 @@
       "change_type": "new_trial",
       "old": null,
       "new": "TERMINATED",
-      "at": "2026-12-21T17:45:27.251463"
+      "at": "2026-12-28T18:50:01.092524"
+    },
+    {
+      "nct_id": "NCT02587858",
+      "disease": "inad",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:50:01.092524"
     },
     {
       "nct_id": "NCT03999814",
@@ -2791,7 +2783,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:27.251463"
+      "at": "2026-12-28T18:50:01.092524"
     },
     {
       "nct_id": "NCT04027816",
@@ -2799,7 +2791,15 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:27.251463"
+      "at": "2026-12-28T18:50:01.092524"
+    },
+    {
+      "nct_id": "NCT05440994",
+      "disease": "inad",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:50:01.092524"
     },
     {
       "nct_id": "NCT06912841",
@@ -2807,15 +2807,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "ENROLLING_BY_INVITATION",
-      "at": "2026-12-21T17:45:27.251463"
-    },
-    {
-      "nct_id": "NCT07102524",
-      "disease": "slc13a5",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "RECRUITING",
-      "at": "2026-12-21T17:45:29.029542"
+      "at": "2026-12-28T18:50:01.092524"
     },
     {
       "nct_id": "NCT04681781",
@@ -2823,7 +2815,15 @@
       "change_type": "new_trial",
       "old": null,
       "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:29.029542"
+      "at": "2026-12-28T18:50:03.103883"
+    },
+    {
+      "nct_id": "NCT07102524",
+      "disease": "slc13a5",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "RECRUITING",
+      "at": "2026-12-28T18:50:03.103883"
     },
     {
       "nct_id": "NCT06144957",
@@ -2831,55 +2831,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:29.029542"
-    },
-    {
-      "nct_id": "NCT04020848",
-      "disease": "ahc",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:29.935158"
-    },
-    {
-      "nct_id": "NCT02408354",
-      "disease": "ahc",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:29.935158"
-    },
-    {
-      "nct_id": "NCT03857607",
-      "disease": "ahc",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "UNKNOWN",
-      "at": "2026-12-21T17:45:29.935158"
-    },
-    {
-      "nct_id": "NCT06248645",
-      "disease": "ahc",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:29.935158"
-    },
-    {
-      "nct_id": "NCT06007521",
-      "disease": "ahc",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:29.935158"
-    },
-    {
-      "nct_id": "NCT00931164",
-      "disease": "ahc",
-      "change_type": "new_trial",
-      "old": null,
-      "new": "COMPLETED",
-      "at": "2026-12-21T17:45:29.935158"
+      "at": "2026-12-28T18:50:03.103883"
     },
     {
       "nct_id": "NCT00682513",
@@ -2887,7 +2839,55 @@
       "change_type": "new_trial",
       "old": null,
       "new": "ACTIVE_NOT_RECRUITING",
-      "at": "2026-12-21T17:45:29.935158"
+      "at": "2026-12-28T18:50:04.347898"
+    },
+    {
+      "nct_id": "NCT04020848",
+      "disease": "ahc",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:50:04.347898"
+    },
+    {
+      "nct_id": "NCT03857607",
+      "disease": "ahc",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "UNKNOWN",
+      "at": "2026-12-28T18:50:04.347898"
+    },
+    {
+      "nct_id": "NCT02408354",
+      "disease": "ahc",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:50:04.347898"
+    },
+    {
+      "nct_id": "NCT06007521",
+      "disease": "ahc",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:50:04.347898"
+    },
+    {
+      "nct_id": "NCT00931164",
+      "disease": "ahc",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:50:04.347898"
+    },
+    {
+      "nct_id": "NCT06248645",
+      "disease": "ahc",
+      "change_type": "new_trial",
+      "old": null,
+      "new": "COMPLETED",
+      "at": "2026-12-28T18:50:04.347898"
     },
     {
       "nct_id": "NCT04944927",
@@ -2895,7 +2895,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "COMPLETED",
-      "at": "2026-12-21T17:45:29.935158"
+      "at": "2026-12-28T18:50:04.347898"
     },
     {
       "nct_id": "NCT03428009",
@@ -2903,7 +2903,7 @@
       "change_type": "new_trial",
       "old": null,
       "new": "RECRUITING",
-      "at": "2026-12-21T17:45:29.935158"
+      "at": "2026-12-28T18:50:04.347898"
     }
   ]
 }
